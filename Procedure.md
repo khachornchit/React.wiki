@@ -1,4 +1,3 @@
-# Procedure
 1. Download this project into your folder
 2. Open the project with Visual Studio Code
 3. Select menu View => Integrated Terminal

@@ -1,0 +1,1 @@
+![Pluto Solutions](https://github.com/plutosolutions/pluto-react-server/blob/master/images/pluto-logo-orange.png)

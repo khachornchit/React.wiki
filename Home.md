@@ -18,7 +18,7 @@ Welcome to the **pluto-react-server** wiki! **Pluto React Server** is an open so
 14. webpack-dev-server
 
 # Demonstrate video
-https://www.youtube.com/watch?v=396ppJeUodE
+https://youtu.be/7AFDLRpvE7o
 
 # About
 Pluto Solutions provide a full time work of **offshore development** and **remote work** for full stack development, front-end development, back-end development, QA, and automation testing. 

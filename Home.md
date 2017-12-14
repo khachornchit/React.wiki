@@ -1,5 +1,7 @@
 ## Pluto React Server 
-**Pluto React Server** is an open source project using webpack and react to initial readiness development server for incoming react projects. It will help developers especially front-end developers to faster start start the react project with less configuration. The project is including react, react-dom, and babel that enabling ES6 and JSX in writing React. So, we just download Pluto React Server then able to coding in React immediately.
+Pluto React Server is a **Readiness React Development Server**. It is an open source project using webpack and react to initial readiness environment for incoming react projects. It will help us to faster start the react projects with less configuration.
+
+It consist of dependcies nodejs,webpack,react,babel,babel-core,babel-loader,babel-preset-es2015,babel-preset-react,css-loader,extract-text-webpack-plugin,html-webpack-plugin,node-sass,react,react-dom,sass-loader,style-loader, and webpack-dev-server.
 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-react-server/wiki/Installation)

@@ -1,5 +1,5 @@
 ## React Development Server 
-Pluto React Development Server is a readiness development server for React Development. It is an open source project using webpack, babel, and necessary dependencies to initial readiness environment for incoming project of React. It will help us to save time of start development and less configuration.
+Pluto React Development Server is a readiness development server for React Development. It uses webpack, babel, and necessary dependencies to initial readiness environment for incoming project of React. It will help us to save time of start development and less configuration.
 
 ## Content
 1. [Installation](https://github.com/plutosolutions/pluto-react-server/wiki/Installation)

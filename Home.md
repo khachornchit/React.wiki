@@ -10,5 +10,5 @@
 ## React Development Server 
 React Development Server is a readiness server for upcoming projects of react development. It uses node.js, webpack, babel, and necessary dependencies to initial readiness environment for incoming project of React. It will help us to save time of start development and less configuration.
 
-* [Introduction Video](https://youtu.be/7AFDLRpvE7o)
+* [Introduction Video](https://www.youtube.com/watch?v=7AFDLRpvE7o&list=PL2kpAKrPYH0TzuEwQZIjeq7NttVk8ejyo)
 * [Hot Module Replacement (HMR) Video](https://youtu.be/k32SCFz4Vtw)

@@ -1,1 +1,1 @@
-© 2017 [Pluto Solutions](https://goo.gl/qqwh6k) | All rights reserved
+© 2017 [Pluto Solutions](http://pluto-solutions) | All rights reserved

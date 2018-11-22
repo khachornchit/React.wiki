@@ -1,2 +1,2 @@
 ## ReactJS Development
-We prepare a readiness environment for upcoming projects of react development. We uses Node.js, TypeScript, webpack, babel, and necessary dependencies to initial readiness environment for incoming project of React. This will help us to save time of start development and less configuration.
+This is an example of ReactJS development by Pluto Solutions. It uses node.js, typescript, webpack, babel, and necessary dependencies to initial readiness environment. We can help clients to develop maintenance ReactJS web applications.
